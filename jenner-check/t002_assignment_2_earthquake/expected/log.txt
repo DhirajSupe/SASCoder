@@ -1,0 +1,110 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2          libname wrister ".";
+NOTE: Libref WRISTER was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_c2dd5c5cde49427ba96d960a147f5edd
+3          /* stand-in rows for the earthquake table the script reads from the wrister library */
+4          data wrister.earthquake;
+5          input type $ magtype $ mag depth;
+6          datalines;
+19         ;
+20         run;
+
+NOTE: The data set WRISTER.EARTHQUAKE has 12 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+21
+22         /* 2. Use the procedure to check the total number of variables, observation
+23               and datatype of the variables in the dataset created. */
+24
+25         proc contents Data = wrister.earthquake;
+26         run;
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+27
+28
+29         /* 3.  Sort the dataset in the ascending order of the variable 'mag'. */
+30
+31         proc sort data = wrister.earthquake;
+32         by mag;
+33         run;
+NOTE: There were 12 observations read from the data set WRISTER.EARTHQUAKE.
+NOTE: The data set WRISTER.EARTHQUAKE has 12 observations and 4 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+34
+35
+36         /*  4. Create a new dataset with any suitable name which contains observation where depth
+37                 is greater than equal to 50 and less than equal to 150. */
+38
+39         data work.earthquakedepth;
+40         set wrister.earthquake;
+41         where depth >= 50 and depth <= 150;
+42         run;
+
+NOTE: There were 7 observations read from the data set WRISTER.EARTHQUAKE.
+      WHERE (depth>=50 and depth<=150);
+NOTE: The data set WORK.EARTHQUAKEDEPTH has 7 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+43
+44         proc print data = work.earthquakedepth;
+45         run;
+
+NOTE: There were 7 observations read from the data set WORK.EARTHQUAKEDEPTH.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+46
+47         /* 5. Create the following report. */
+48
+49         proc report data = wrister.earthquake out = work.magreport;
+50         column type magtype;
+51         define type/group;
+52         define magtype/across;
+53         run;
+
+NOTE: There were 12 observations read from the data set WRISTER.EARTHQUAKE.
+NOTE: The data set WORK.MAGREPORT has 2 observations and 5 variables.
+NOTE: PROCEDURE REPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+54
+55         proc print data = work.magreport;
+56         run;
+
+NOTE: There were 2 observations read from the data set WORK.MAGREPORT.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68

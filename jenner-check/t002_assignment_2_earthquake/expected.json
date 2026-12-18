@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-18T17:21:58.451313Z",
+  "_captured_run_id": "r_c2dd5c5cde49427ba96d960a147f5edd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WRISTER.EARTHQUAKE has 12 observations and 4 variables.",
+    "NOTE: The data set WORK.MAGREPORT has 2 observations and 5 variables.",
+    "NOTE: PROCEDURE REPORT used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

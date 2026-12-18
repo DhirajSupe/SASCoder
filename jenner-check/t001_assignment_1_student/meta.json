@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_assignment_1_student",
+  "source_file": "Assignment_1.sas",
+  "source_blob_sha": "e028d93bbd8c3134209e4aa11043f495b566aa08",
+  "source_commit": "09717585f7d4ef17222f22542c147c0f9f01d0cf",
+  "notes": "Creates school.student with a computed per variable, sorts it two ways, assigns grades and keeps three columns; runs unmodified, school libref pointed at the bundle directory."
+}
