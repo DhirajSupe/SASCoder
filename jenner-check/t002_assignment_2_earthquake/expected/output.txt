@@ -1,0 +1,62 @@
+                                                   The Jenner System               17:21 Friday, December 18, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WRISTER.EARTHQUAKE     Observations          12
+                          Member Type          DATA                   Variables             4
+                          Engine               PARQUET                Indexes               0
+                          Created              12/18/2026 17:21:48    Observation Length    32
+                          Last Modified        12/18/2026 17:21:48    Deleted Observations  0
+                          Protection                                  Compressed            NO
+                          Data Set Type                               Sorted                NO
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+                                       Data Set Page Size  8192
+                                       Max Obs per Page    254
+                                       Filename            ././earthquake.parquet
+                                       Release Created     1.5.144
+                                       Host Created        LINUX
+                                       Inode Number        16548025
+                                       Access Permission   rw-r--r--
+                                       File Size (bytes)   3084
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                              #    Variable    Type    Len
+
+                                              4    depth       Num       8
+                                              3    mag         Num       8
+                                              2    magtype     Char      8
+                                              1    type        Char      8
+
+                                                   The Jenner System               17:21 Friday, December 18, 2026     2
+
+                                       Obs    type        magtype    mag    depth
+
+                                        1     earthqua      ml       3.1      55
+                                        2     earthqua      ml       3.4      60
+                                        3     earthqua      mb       4.6      75
+                                        4     earthqua      mb       4.8     150
+                                        5     earthqua      mb       4.9      90
+                                        6     earthqua      mw       5.2     120
+                                        7     earthqua      mw       5.7     140
+
+                                                   The Jenner System               17:21 Friday, December 18, 2026     3
+
+                                                             magtype
+                                                    mb         ml         mw
+                                       type              N          N          N
+                                       earthqua          4          3          3
+                                       explosio          1          1          .
+                                                   The Jenner System               17:21 Friday, December 18, 2026     4
+
+                                   Obs    type        _C2_    _C3_    _C4_    _BREAK_
+
+                                    1     earthqua      4       3       3
+                                    2     explosio      1       1       .
+

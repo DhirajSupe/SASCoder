@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-18T17:21:58.449309Z",
+  "_captured_run_id": "r_728590eda2344897920e9793d4d8119f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "The data set SCHOOL.STUDENT has 7 observations and 6 variables.",
+    "The data set WORK.STUD has 7 observations and 7 variables.",
+    "The data set SCHOOL.STUDENT1 has 7 observations and 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

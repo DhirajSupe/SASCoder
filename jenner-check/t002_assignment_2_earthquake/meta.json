@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_assignment_2_earthquake",
+  "source_file": "Assignment_2.sas",
+  "source_blob_sha": "2c7ce49ce3f6041e03cba5902e7e0d230199b923",
+  "source_commit": "09717585f7d4ef17222f22542c147c0f9f01d0cf",
+  "notes": "PROC CONTENTS, SORT, WHERE subset and PROC REPORT on wrister.earthquake; the table is a 12-row stand-in with the columns the script uses (type, magtype, mag, depth), wrister libref pointed at the bundle directory."
+}

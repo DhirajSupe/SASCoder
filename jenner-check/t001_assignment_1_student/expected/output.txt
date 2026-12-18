@@ -1,0 +1,60 @@
+                                                   The Jenner System               17:21 Friday, December 18, 2026     1
+
+                                   Obs    rno    name      m1    m2    gender     per
+
+                                    1      1     harry     98    99    male      98.5
+                                    2      2     mac       99    98    male      98.5
+                                    3      3     pooja     99    97    female    98.0
+                                    4      4     geeta     99    99    female    99.0
+                                    5      5     rox       78    65    male      71.5
+                                    6      6     ramesh    65    55    male      60.0
+                                    7      7     nita      45    63    female    54.0
+
+                                                   The Jenner System               17:21 Friday, December 18, 2026     2
+
+                                   Obs    rno    name      m1    m2    gender     per
+
+                                    1      7     nita      45    63    female    54.0
+                                    2      6     ramesh    65    55    male      60.0
+                                    3      5     rox       78    65    male      71.5
+                                    4      3     pooja     99    97    female    98.0
+                                    5      1     harry     98    99    male      98.5
+                                    6      2     mac       99    98    male      98.5
+                                    7      4     geeta     99    99    female    99.0
+
+                                                   The Jenner System               17:21 Friday, December 18, 2026     3
+
+                                   Obs    rno    name      m1    m2    gender     per
+
+                                    1      4     geeta     99    99    female    99.0
+                                    2      3     pooja     99    97    female    98.0
+                                    3      7     nita      45    63    female    54.0
+                                    4      1     harry     98    99    male      98.5
+                                    5      2     mac       99    98    male      98.5
+                                    6      5     rox       78    65    male      71.5
+                                    7      6     ramesh    65    55    male      60.0
+
+                                                   The Jenner System               17:21 Friday, December 18, 2026     4
+
+                           Obs    rno    name      m1    m2    gender     per    Grade
+
+                            1      4     geeta     99    99    female    99.0    Distinction
+                            2      3     pooja     99    97    female    98.0    Distinction
+                            3      7     nita      45    63    female    54.0    Second Clas
+                            4      1     harry     98    99    male      98.5    Distinction
+                            5      2     mac       99    98    male      98.5    Distinction
+                            6      5     rox       78    65    male      71.5    First Class
+                            7      6     ramesh    65    55    male      60.0    First Class
+
+                                                   The Jenner System               17:21 Friday, December 18, 2026     5
+
+                                            Obs    name      gender     per
+
+                                             1     geeta     female    99.0
+                                             2     pooja     female    98.0
+                                             3     nita      female    54.0
+                                             4     harry     male      98.5
+                                             5     mac       male      98.5
+                                             6     rox       male      71.5
+                                             7     ramesh    male      60.0
+

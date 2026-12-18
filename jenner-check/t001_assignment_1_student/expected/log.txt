@@ -1,0 +1,141 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2          libname school ".";
+NOTE: Libref SCHOOL was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_728590eda2344897920e9793d4d8119f
+3
+4          /* 1. SAS Programme to create permanant library "school" & dataset "student" Also creating
+5                variable named "per" to store percentage of the student */
+6
+7
+8          data school.student;
+9          input rno name$ m1 m2 gender$;
+10         per = (m1+m2)/2;
+11         datalines;
+19         ;
+20         run;
+
+NOTE: The data set SCHOOL.STUDENT has 7 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+21
+22         proc print data=school.student;
+23         run;
+
+NOTE: There were 7 observations read from the data set SCHOOL.STUDENT.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+24
+25
+26         /* 2. SAS prog. to sort the result in descending order of percentage */
+27
+28         proc sort data = school.student;
+29         by per;
+30         run;
+NOTE: There were 7 observations read from the data set SCHOOL.STUDENT.
+NOTE: The data set SCHOOL.STUDENT has 7 observations and 6 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+31
+32         proc print data = school.student;
+33         run;
+
+NOTE: There were 7 observations read from the data set SCHOOL.STUDENT.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+34
+35
+36         /* 3. To sort the data in ascending order of gender and then descending order of percentage */
+37
+38         proc sort data = school.student;
+39         by gender DESCENDING per;
+40         run;
+NOTE: There were 7 observations read from the data set SCHOOL.STUDENT.
+NOTE: The data set SCHOOL.STUDENT has 7 observations and 6 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+41
+42         proc print data = school.student;
+43         run;
+
+NOTE: There were 7 observations read from the data set SCHOOL.STUDENT.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+44
+45
+46         /* 4. Prog. to assign the grades to student on the basis of percentage */
+47
+48
+49         data work.stud;
+50         set school.student;
+51         	if per => 75 then Grade = "Distinction";
+52         	else if per => 60 and per < 75 then Grade = "First Class";
+53         	else if per => 50 and per < 60 then Grade = "Second Class";
+54         	else if per => 40 and per < 50 then Grade = "Passed Class";
+55         	else grade = "Failed";
+56         run;
+
+NOTE: There were 7 observations read from the data set SCHOOL.STUDENT.
+NOTE: The data set WORK.STUD has 7 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+57
+58         proc print data=work.stud;
+59         run;
+
+NOTE: There were 7 observations read from the data set WORK.STUD.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+60
+61
+62         /* 5.  to create new dataset  student1 which contains only "name","gender" & "per" variables from
+63                student dataset */
+64
+65         Data school.student1;
+66         set school.student;
+67         keep name gender per;
+68         run;
+
+NOTE: There were 7 observations read from the data set SCHOOL.STUDENT.
+NOTE: The data set SCHOOL.STUDENT1 has 7 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+69
+70         proc print data=school.student1;
+71         run;
+
+NOTE: There were 7 observations read from the data set SCHOOL.STUDENT1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+72
